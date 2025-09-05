@@ -1,0 +1,6 @@
+CREATE TABLE vehicles (
+    id SERIAL PRIMARY KEY,
+    marca VARCHAR(50) NOT NULL,
+    modelo VARCHAR(50) NOT NULL,
+    ano VARCHAR(4) NOT NULL
+);
